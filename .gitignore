@@ -1,0 +1,11 @@
+# Environnement Python
+venv/
+__pycache__/
+*.pyc
+
+# Base de données locale
+news.db
+
+# Variables sensibles
+.env
+
